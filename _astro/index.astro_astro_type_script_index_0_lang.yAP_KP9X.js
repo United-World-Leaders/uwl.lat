@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-cf]`);if(e){let t=[...document.querySelectorAll(`[data-cg] > a`)];e.addEventListener(`click`,n=>{let r=n.target.closest(`[data-d]`);if(!r)return;let i=r.dataset.d;e.querySelectorAll(`[data-d]`).forEach(e=>e.setAttribute(`aria-pressed`,e===r)),t.forEach(e=>e.classList.toggle(`is-hidden`,i!==`all`&&e.dataset.domain!==i))})}
